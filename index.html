@@ -1,0 +1,207 @@
+﻿import React, { useState } from 'react';
+
+const App = () => {
+  const [language, setLanguage] = useState('en'); // 'en' for English, 'bn' for Bangla
+
+  const toggleLanguage = () => {
+    setLanguage(prevLang => (prevLang === 'en' ? 'bn' : 'en'));
+  };
+
+  const content = {
+    en: {
+      title: "July Uprising: The Hidden Design, Police Killings, and Yunus Government's Accountability",
+      sections: [
+        {
+          id: "intro",
+          title: "Introduction",
+          description: "The July-August 2024 uprising in Bangladesh, known as the 'July Revolution', was not merely a protest against specific government policies. It was a culmination of deep-seated public discontent, economic crises, corruption, and human rights violations. This presentation aims to uncover the 'hidden design' behind the police killings during this period and analyze the role and accountability of Dr. Muhammad Yunus's interim government.",
+          points: []
+        },
+        {
+          id: "planned_nature",
+          title: "The Planned Nature of the Movement: 'Meticulous Design' and Student Leaders' Confessions",
+          description: "Evidence suggests the July movement was not spontaneous but meticulously planned, with violence as a justified tool for success.",
+          points: [
+            "**Hasibul Alam's Confession:** Stated that 'the revolution would not have been achieved so easily without burning the metro rail or killing the police.' This indicates planned violence.",
+            "**Nahid Islam's 'Call for Armed Struggle':** Admitted to preparing a video message calling for armed struggle if a 'massacre' occurred.",
+            "**Akhtaruzzaman Azad's Analysis:** Described the movement as 'meticulously designed' for government overthrow, using 'the corpses of ordinary people as capital and catalysts.' This highlights a deceptive and premeditated nature."
+          ]
+        },
+        {
+          id: "police_casualties",
+          title: "Official Police Casualties: Debates and Actual Numbers",
+          description: "The official count of police casualties during the July-August 2024 uprising stands at 44, supported by UN reports. However, other claims exist.",
+          points: [
+            "**Official Count:** 44 police members killed, with 2,308 injured. 25 police officers died on August 5, 2024, the day Sheikh Hasina resigned.",
+            "**Disputed Claims:** Claims of 3108 or 147 deaths are not supported by reliable official or international sources, likely stemming from misinterpretations or unofficial blogs.",
+            "**Overall Casualties:** UN estimates over 1400 total deaths during the unrest, including civilians, but this is not specific to police."
+          ]
+        },
+        {
+          id: "yunus_involvement",
+          title: "Dr. Yunus's Involvement: Indirect Accountability and Role in Halting Justice",
+          description: "While no direct evidence links Dr. Yunus to ordering killings, his indirect involvement and subsequent actions raise significant questions about his accountability.",
+          points: [
+            "**Contact with Movement Leaders:** Student leader Hannan Masud confirmed direct contact with Dr. Yunus on August 1, 2024, during which Yunus encouraged them and promised support.",
+            "**'Meticulous Design' and 'Mastermind' Statements:** Dr. Yunus himself used 'meticulously designed' to describe the movement and referred to his special assistant Mahfuz Alam as a 'mastermind,' indicating high-level planning.",
+            "**Decision to Halt Trials:** His interim government issued an order to halt all cases, arrests, or harassment related to the July 15 - August 8 events, effectively denying justice to the families of the 44 killed police members. This decision is viewed as a violation of human rights internationally.",
+            "**ICC Allegations:** Allegations of crimes against humanity, including police killings, have been filed against Dr. Yunus at the International Criminal Court (ICC), though these are yet to be proven."
+          ]
+        },
+        {
+          id: "baniachong_case",
+          title: "The Baniachong Incident: A Tragic Case Study and Unanswered Questions",
+          description: "The killing of SI Santosh Chowdhury in Baniachong on August 5, 2024, stands out as a particularly disturbing event, revealing layers of complexity and underlying societal issues.",
+          points: [
+            "**Targeted Killing:** SI Santosh Chowdhury was specifically targeted and beaten to death after police firing killed six villagers. Accusations of his involvement in the firing and past abuse of power were cited as reasons.",
+            "**Role of Religious Identity:** Nobonita Chowdhury's video titled 'Why was Hindu police 'selected' for killing?' raises the alarming question of whether his minority religious identity played a role. This highlights a potentially dark aspect of societal psychology, indicating selective violence.",
+            "**Army's Dilemma:** The army, while rescuing over fifty police members, handed over SI Santosh Chowdhury to the mob after negotiations failed. This was a strategic yet morally questionable decision under extreme pressure, given the mob's insistence and the ongoing violence.",
+            "**Lack of Justice:** Despite a murder case being filed, there has been minimal progress in the investigation, and no arrests have been made, reinforcing the broader issue of impunity under the Yunus government's general amnesty."
+          ]
+        },
+        {
+          id: "conclusion",
+          title: "Conclusion",
+          description: "The July 2024 uprising, while stemming from public discontent, was marked by a 'meticulous design' that included planned violence, notably police killings. Dr. Muhammad Yunus's government, despite coming to power as a result of this movement, has halted the trials for these killings, denying justice to the victims' families. This decision, coupled with his acknowledged role in the 'design,' raises serious questions about his indirect accountability and the state of human rights and justice in Bangladesh. This research aims to provide a comprehensive account to support the demand for justice and accountability.",
+          points: []
+        }
+      ]
+    },
+    bn: {
+      title: "জুলাই অভ্যুত্থান: গোপন নকশা, পুলিশ হত্যা ও ড. ইউনুস সরকারের দায়",
+      sections: [
+        {
+          id: "intro",
+          title: "ভূমিকা",
+          description: "২০২৪ সালের জুলাই-আগস্ট মাস বাংলাদেশের ইতিহাসে এক নতুন এবং বেদনাদায়ক অধ্যায় যোগ করেছে। একটি কোটা সংস্কার আন্দোলন কীভাবে দ্রুত একটি সরকার পতন আন্দোলনের রূপ নিল, তা অনেকের কাছেই রহস্যময়। এই গণ-অভ্যুত্থান, যা 'জুলাই বিপ্লব' নামেও পরিচিত, কেবল একটি নির্দিষ্ট সরকারি নীতির বিরুদ্ধে প্রতিবাদ ছিল না, বরং দীর্ঘদিনের পুঞ্জীভূত জনঅসন্তোষ, অর্থনৈতিক সংকট, দুর্নীতি এবং মানবাধিকার লঙ্ঘনের এক সম্মিলিত বিস্ফোরণ ছিল। এই অস্থিরতার সময় ঘটে যাওয়া পুলিশ হত্যা এবং পরবর্তীকালে ড. মুহাম্মদ ইউনুসের নেতৃত্বাধীন অন্তর্বর্তীকালীন সরকার কর্তৃক তার বিচার প্রক্রিয়া বন্ধ করে দেওয়া, দেশের বিচার ব্যবস্থা এবং মানবাধিকার পরিস্থিতি নিয়ে গভীর প্রশ্ন তৈরি করেছে। এই প্রবন্ধের উদ্দেশ্য হলো, তথ্যের গভীরে গিয়ে এই ঘটনার পেছনের 'গোপন নকশা' উন্মোচন করা, পুলিশ হত্যার পরিকল্পিত প্রকৃতি তুলে ধরা এবং এই ঘটনায় ড. মুহাম্মদ ইউনুসের নেতৃত্বাধীন অন্তর্বর্তী সরকারের ভূমিকা ও দায়বদ্ধতা বিশ্লেষণ করা।",
+          points: []
+        },
+        {
+          id: "planned_nature",
+          title: "আন্দোলনের পরিকল্পিত প্রকৃতি: 'মেটিকিউলাস ডিজাইন' ও ছাত্রনেতাদের স্বীকারোক্তি",
+          description: "জুলাই আন্দোলন যে কেবল একটি স্বতঃস্ফূর্ত কোটা সংস্কার আন্দোলন ছিল না, বরং এর পেছনে একটি সুদূরপ্রসারী পরিকল্পনা ছিল, তা বিভিন্ন তথ্যপ্রমাণ থেকে স্পষ্ট। এই 'গোপন নকশা' আন্দোলনের প্রতিটি ধাপে সহিংসতার ব্যবহারকে বৈধতা দিয়েছে।",
+          points: [
+            "**হাসিবুল আলমের স্বীকারোক্তি:** তিনি বলেছেন, 'মেট্রোরেলে আগুন না দিলে, কিংবা পুলিশদেরকে না মারা হলে বিপ্লবটা এত সহজে অর্জিত হতো না'। এটি পরিকল্পিত সহিংসতার ইঙ্গিত দেয়।",
+            "**নাহিদ ইসলামের 'সশস্ত্র সংগ্রামের আহ্বান':** তিনি ৫ আগস্ট একটি ভিডিও বার্তা দিয়েছিলেন যেখানে 'গণহত্যা' হলে সশস্ত্র সংগ্রামের আহ্বান থাকবে বলে জানিয়েছিলেন।",
+            "**আখতারুজ্জামান আজাদের বিশ্লেষণ:** তিনি জুলাই আন্দোলনকে 'মেটিকিউলাসলি ডিজাইন্‌ড' এবং 'প্রতারণাপূর্ণ' বলে বর্ণনা করেছেন, যেখানে 'সাধারণ মানুষের লাশকেই পুঁজি ও প্রভাবক হিশেবে ব্যবহার করা হয়েছে'।"
+          ]
+        },
+        {
+          id: "police_casualties",
+          title: "৪৪ জন পুলিশ নিহতের সরকারি পরিসংখ্যান: বিতর্ক ও প্রকৃত সংখ্যা",
+          description: "২০২৪ সালের জুলাই-আগস্ট অভ্যুত্থানের সময় সরকারি তথ্য অনুযায়ী ৪৪ জন পুলিশ সদস্য নিহত হয়েছিলেন, যা জাতিসংঘের মানবাধিকার কমিশনের প্রতিবেদনেও নিশ্চিত করা হয়েছে।",
+          points: [
+            "**সরকারি সংখ্যা:** ৪৪ জন পুলিশ সদস্য নিহত এবং ২,৩০৮ জন আহত। ৫ আগস্ট, ২০২৪ তারিখে শেখ হাসিনার পদত্যাগের দিন ২৫ জন পুলিশ অফিসার মারা যান।",
+            "**বিতর্কিত দাবি:** ৩১০৮ বা ১৪৭ জন নিহতের দাবি নির্ভরযোগ্য সরকারি বা আন্তর্জাতিক সূত্রে সমর্থিত নয়, যা সম্ভবত ভুল তথ্য বা অতিরঞ্জনের ফল।",
+            "**মোট হতাহত:** জাতিসংঘের অনুমান অনুযায়ী, সামগ্রিক অস্থিরতায় ১৪০০ জনেরও বেশি মানুষ নিহত হতে পারে, যার মধ্যে পুলিশ সদস্যরাও অন্তর্ভুক্ত।"
+          ]
+        },
+        {
+          id: "yunus_involvement",
+          title: "ড. ইউনুসের সংশ্লিষ্টতা: পরোক্ষ দায় ও বিচার বন্ধের ভূমিকা",
+          description: "ড. মুহাম্মদ ইউনুসের পুলিশ হত্যার সরাসরি নির্দেশ বা পরিকল্পনার কোনো অকাট্য প্রমাণ নেই। তবে, তাঁর পরোক্ষ সংশ্লিষ্টতা এবং আন্দোলনের ফলাফলে সুবিধাভোগী হওয়ার যথেষ্ট তথ্য বিদ্যমান।",
+          points: [
+            "**আন্দোলনকারীদের সাথে যোগাযোগ:** ছাত্রনেতা হান্নান মাসুদ ১ আগস্ট ২০২৪ রাতে ড. ইউনুসের সাথে যোগাযোগের কথা স্বীকার করেছেন, যেখানে ইউনুস তাদের উৎসাহ ও সহযোগিতার আশ্বাস দেন।",
+            "**'মেটিকিউলাস ডিজাইন' ও 'মাস্টারমাইন্ড' শব্দ ব্যবহার:** ড. ইউনুস নিজেই জুলাই আন্দোলনকে 'মেটিকিউলাসলি ডিজাইন্‌ড' বলেছেন এবং মাহফুজ আলমকে 'মাস্টারমাইন্ড' হিসেবে পরিচয় করিয়ে দিয়েছেন, যা আন্দোলনের উচ্চপর্যায়ের পরিকল্পনার ইঙ্গিত দেয়।",
+            "**বিচার বন্ধের সিদ্ধান্ত:** তাঁর অন্তর্বর্তী সরকার ১৫ জুলাই থেকে ৮ আগস্ট পর্যন্ত সংঘটিত ঘটনা সম্পর্কিত সকল মামলা, গ্রেপ্তার বা হয়রানি স্থগিত রাখার নির্দেশ দিয়েছে, যা নিহত পুলিশ পরিবারদের ন্যায়বিচার থেকে বঞ্চিত করেছে এবং আন্তর্জাতিকভাবে মানবাধিকার লঙ্ঘন হিসেবে বিবেচিত।",
+            "**আইসিসি-তে অভিযোগ:** আন্তর্জাতিক ফৌজদারি আদালতে (ICC) ড. ইউনুসের বিরুদ্ধে মানবতাবিরোধী অপরাধের অভিযোগ দায়ের করা হয়েছে, যেখানে পুলিশ হত্যার উল্লেখ রয়েছে।"
+          ]
+        },
+        {
+          id: "baniachong_case",
+          title: "বানিয়াচংয়ে এসআই সন্তোষ চৌধুরী হত্যাকাণ্ড: একটি মর্মান্তিক চিত্র ও নিহিত প্রশ্ন",
+          description: "২০২৪ সালের ৫ই আগস্ট হবিগঞ্জের বানিয়াচংয়ে ঘটে যাওয়া এসআই সন্তোষ চৌধুরীর হত্যাকাণ্ড ছিল ব্যাপক জনবিক্ষোভের এক মর্মান্তিক দৃষ্টান্ত।",
+          points: [
+            "**লক্ষ্যবস্তু করার কারণ:** সন্তোষ চৌধুরীর বিরুদ্ধে প্রাথমিক গুলিবর্ষণে জড়িত থাকা এবং পূর্বে ক্ষমতার অপব্যবহারের অভিযোগ ছিল। মাদক কারবারিদের সম্ভাব্য ভূমিকাও আলোচিত হয়েছে।",
+            "**ধর্মীয় পরিচয়ের উদ্বেগজনক প্রশ্ন:** নবনীতা চৌধুরীর ভিডিওর শিরোনামে 'হিন্দু পুলিশকে 'বাছাই করে' হত্যা কেন?' প্রশ্নটি উত্থাপন করা হয়েছে, যা তার সংখ্যালঘু হিন্দু ধর্মীয় পরিচয়ের সম্ভাব্য ভূমিকা নিয়ে উদ্বেগ তৈরি করে।",
+            "**সেনাবাহিনীর কৌশলগত সিদ্ধান্ত:** সেনাবাহিনী অর্ধশতাধিক পুলিশ সদস্যকে উদ্ধার করলেও, জনতার চাপে এসআই সন্তোষ চৌধুরীকে তাদের হাতে তুলে দেয়, যা একটি কৌশলগত কিন্তু নৈতিকভাবে প্রশ্নবিদ্ধ সিদ্ধান্ত ছিল।",
+            "**বিচারহীনতা:** এই হত্যাকাণ্ডের ঘটনায় মামলা হলেও তদন্তে সামান্য অগ্রগতি হয়েছে এবং কোনো গ্রেপ্তার হয়নি, যা বিচারহীনতার চিত্রকে আরও স্পষ্ট করে।"
+          ]
+        },
+        {
+          id: "conclusion",
+          title: "উপসংহার",
+          description: "২০২৪ সালের জুলাই অভ্যুত্থান বাংলাদেশের রাজনৈতিক ইতিহাসে এক জটিল ও সহিংস পরিবর্তন এনেছে, যা একটি আপাত শান্তিপূর্ণ কোটা সংস্কার আন্দোলন থেকে পূর্বপরিকল্পিত সরকার পতনে রূপান্তরিত হয়। এই গবেষণায় প্রাপ্ত তথ্যপ্রমাণ, বিশেষত ছাত্রনেতাদের সরাসরি স্বীকারোক্তি এবং আখতারুজ্জামান আজাদের বিশ্লেষণ, স্পষ্ট ইঙ্গিত দেয় যে পুলিশ হত্যা ছিল একটি বৃহত্তর 'মেটিকিউলাস ডিজাইন'-এর অংশ, যেখানে সহিংসতাকে বিপ্লবের সফলতার জন্য অপরিহার্য মনে করা হয়েছিল।",
+          points: []
+        }
+      ]
+    }
+  };
+
+  const audioSrc = "https://github.com/NurulIslam-NH/Police_Killing_Audio/raw/refs/heads/main/Bangladesh's%20Bloody%20Summer_%20Unpacking%20the%20_Meticulous%20Design_%20Behind%20the%202024%20Uprising%20and%20Elusive%20Justice.mp3";
+
+  return (
+    <div className="min-h-screen bg-gray-100 font-sans text-gray-800 flex flex-col items-center p-4 sm:p-8">
+      {/* Header and Language Toggle */}
+      <header className="w-full max-w-4xl bg-white shadow-lg rounded-lg p-4 mb-8 flex flex-col sm:flex-row justify-between items-center">
+        <h1 className="text-2xl sm:text-3xl font-bold text-blue-800 text-center sm:text-left mb-4 sm:mb-0">
+          {content[language].title}
+        </h1>
+        <div className="flex space-x-2">
+          <button
+            onClick={() => setLanguage('en')}
+            className={`px-4 py-2 rounded-md font-semibold transition-colors duration-200 ${
+              language === 'en' ? 'bg-blue-600 text-white' : 'bg-gray-200 text-gray-700 hover:bg-blue-100'
+            }`}
+          >
+            English
+          </button>
+          <button
+            onClick={() => setLanguage('bn')}
+            className={`px-4 py-2 rounded-md font-semibold transition-colors duration-200 ${
+              language === 'bn' ? 'bg-blue-600 text-white' : 'bg-gray-200 text-gray-700 hover:bg-blue-100'
+            }`}
+          >
+            বাংলা
+          </button>
+        </div>
+      </header>
+
+      {/* Audio Overview Section */}
+      <section className="w-full max-w-4xl bg-white shadow-lg rounded-lg p-6 mb-8">
+        <h2 className="text-xl sm:text-2xl font-semibold text-blue-700 mb-4">
+          {language === 'en' ? 'Audio Overview' : 'অডিও ওভারভিউ'}
+        </h2>
+        <div className="flex flex-col items-center justify-center p-4 border border-gray-300 rounded-md bg-gray-50">
+          <p className="text-gray-600 mb-4 text-center">
+            {language === 'en'
+              ? 'An audio overview of the presentation is available below.'
+              : 'প্রেজেন্টেশনটির একটি অডিও ওভারভিউ নিচে উপলব্ধ।'}
+          </p>
+          <audio controls className="w-full max-w-md">
+            <source src={audioSrc} type="audio/mpeg" />
+            {language === 'en' ? 'Your browser does not support the audio element.' : 'আপনার ব্রাউজার অডিও উপাদান সমর্থন করে না।'}
+          </audio>
+        </div>
+      </section>
+
+      {/* Content Sections */}
+      {content[language].sections.map((section, index) => (
+        <section key={section.id} className="w-full max-w-4xl bg-white shadow-lg rounded-lg p-6 mb-8">
+          <h2 className="text-xl sm:text-2xl font-semibold text-blue-700 mb-4 border-b pb-2">
+            {`${index + 1}. ${section.title}`}
+          </h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            {section.description}
+          </p>
+          {section.points && section.points.length > 0 && (
+            <ul className="list-disc list-inside space-y-2 text-gray-700">
+              {section.points.map((point, pointIndex) => (
+                <li key={pointIndex} className="leading-relaxed" dangerouslySetInnerHTML={{ __html: point }}></li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+
+      {/* Footer */}
+      <footer className="w-full max-w-4xl text-center text-gray-600 text-sm mt-8 p-4">
+        {language === 'en'
+          ? 'Interactive Presentation based on the research paper "July Uprising: The Hidden Design, Police Killings, and Yunus Government\'s Accountability".'
+          : 'গবেষণা প্রবন্ধ "জুলাই অভ্যুত্থান: গোপন নকশা, পুলিশ হত্যা ও ড. ইউনুস সরকারের দায়" এর উপর ভিত্তি করে তৈরি ইন্টারঅ্যাক্টিভ প্রেজেন্টেশন।'}
+      </footer>
+    </div>
+  );
+};
+
+export default App;
